@@ -4,19 +4,19 @@
     "url": "https://tma.tppm.ru/",
     "icon": "https://icons.duckduckgo.com/ip3/tma.tppm.ru.ico",
     "slug": "frontend",
-    "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.98%",
-    "time": 789,
-    "timeDay": 0,
-    "timeWeek": 789,
-    "timeMonth": 789,
-    "timeYear": 789,
+    "status": "up",
+    "uptime": "83.20%",
+    "uptimeDay": "21.95%",
+    "uptimeWeek": "83.20%",
+    "uptimeMonth": "83.20%",
+    "uptimeYear": "83.20%",
+    "time": 771,
+    "timeDay": 699,
+    "timeWeek": 771,
+    "timeMonth": 771,
+    "timeYear": 771,
     "dailyMinutesDown": {
-      "2026-12-01": 1
+      "2026-12-01": 1124
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://tma.tppm.ru/api/docs/openapi.json",
     "icon": "https://icons.duckduckgo.com/ip3/tma.tppm.ru.ico",
     "slug": "backend",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
-    "time": 844,
-    "timeDay": 0,
-    "timeWeek": 844,
-    "timeMonth": 844,
-    "timeYear": 844,
+    "status": "up",
+    "uptime": "83.21%",
+    "uptimeDay": "21.98%",
+    "uptimeWeek": "83.21%",
+    "uptimeMonth": "83.21%",
+    "uptimeYear": "83.21%",
+    "time": 824,
+    "timeDay": 743,
+    "timeWeek": 824,
+    "timeMonth": 824,
+    "timeYear": 824,
     "dailyMinutesDown": {
-      "2026-12-01": 1
+      "2026-12-01": 1123
     }
   },
   {
@@ -44,17 +44,19 @@
     "url": "$SDP_PROBE_URL",
     "icon": "https://tppmru.github.io/status/status-icon.svg",
     "slug": "service-desk-on-premise",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1170,
-    "timeDay": 0,
-    "timeWeek": 1170,
-    "timeMonth": 1170,
-    "timeYear": 1170,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "83.21%",
+    "uptimeDay": "22.01%",
+    "uptimeWeek": "83.21%",
+    "uptimeMonth": "83.21%",
+    "uptimeYear": "83.21%",
+    "time": 1160,
+    "timeDay": 1121,
+    "timeWeek": 1160,
+    "timeMonth": 1160,
+    "timeYear": 1160,
+    "dailyMinutesDown": {
+      "2026-12-01": 1123
+    }
   }
 ]
